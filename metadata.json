@@ -1,0 +1,8 @@
+{
+  "name": "CareerFlow AI",
+  "description": "An all-in-one AI career assistant for students. Build professional CVs, find suitable jobs via Google Search, and get personalized career guidance through interactive AI assessments.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
